@@ -1,0 +1,91 @@
+Stock photos via Openverse (CC0 / public domain)
+elektro-1.jpg	Michal Jarmoluk	cc0	https://stocksnap.io/photo/electrician-electricity-QJ55PI34SY
+elektro-2.jpg	Michal Jarmoluk	cc0	https://stocksnap.io/photo/electrician-electricity-3A5FXM89OG
+elektro-3.jpg	Tomwsulcer	cc0	https://commons.wikimedia.org/w/index.php?curid=31933227
+elektro-4.jpg	libraryofcongress	cc0	https://www.rawpixel.com/image/8649058/image-art-vintage-public-domain
+elektro-5.jpg	None	cc0	https://www.rawpixel.com/image/13986375/dr-richard-trood-medical-electrician-78-wigmore-street-london
+it-1.jpg	Tirza van Dijk	cc0	https://stocksnap.io/photo/coding-programming-MJZPCHLERD
+it-2.jpg	Christina Morillo	cc0	https://stocksnap.io/photo/conferenceroom-meeting-GVUWVKUHZE
+it-3.jpg	Christina Morillo	cc0	https://stocksnap.io/photo/developer-discuss-OEIJJX36TI
+it-4.jpg	Christina Morillo	cc0	https://stocksnap.io/photo/developer-books-KAUFJW1PEQ
+it-5.jpg	Christina Morillo	cc0	https://stocksnap.io/photo/woman-developers-FVWLQXWZ1P
+bygg-1.jpg	James Frid	cc0	https://stocksnap.io/photo/carpenter-workshop-YPM6VH3FCW
+bygg-2.jpg	Burst	cc0	https://stocksnap.io/photo/carpenter-working-ZMQNOXQMZO
+bygg-3.jpg	James Frid	cc0	https://stocksnap.io/photo/calipers-carpenter-GWIDWSKJJJ
+bygg-4.jpg	Thijs van der Weide	cc0	https://stocksnap.io/photo/craftsman-drill-L8IBQZYEAL
+bygg-5.jpg	Jens Mahnke	cc0	https://stocksnap.io/photo/child-playhouse-X9ACLGGT5Q
+tip-1.jpg	Chetan Menaria	cc0	https://stocksnap.io/photo/torch-welding-93EDC851A3
+tip-2.jpg	Pete Wright	cc0	https://stocksnap.io/photo/people-helmet-WYKHWRBI68
+tip-3.jpg	Darius Anton	cc0	https://stocksnap.io/photo/dark-night-MO2OUO1MD5
+tip-4.jpg	Leonard von Bibra	cc0	https://stocksnap.io/photo/dark-light-FAHVD1I4K9
+tip-5.jpg	waqed walid	cc0	https://stocksnap.io/photo/fire-flame-B1QW38H9VW
+helse-1.jpg	Direct Media	cc0	https://stocksnap.io/photo/caregiver-nurse-PMZZ7WLOAJ
+helse-2.jpg	Direct Media	cc0	https://stocksnap.io/photo/caregiver-nurse-YZHPH1XOHC
+helse-3.jpg	Direct Media	cc0	https://stocksnap.io/photo/caregiver-nurse-TBEMNLXLVQ
+helse-4.jpg	Direct Media	cc0	https://stocksnap.io/photo/female-nurse-XYNYITNTU1
+helse-5.jpg	Direct Media	cc0	https://stocksnap.io/photo/male-nurse-FVE8PSHMKY
+restaurant-1.jpg	Michael Browning	cc0	https://stocksnap.io/photo/restaurant-kitchen-0HCMIT272C
+restaurant-2.jpg	Jorge Zapata	cc0	https://stocksnap.io/photo/pasta-flour-I4MIIMHZ5M
+restaurant-3.jpg	Patryk Dziejma	cc0	https://stocksnap.io/photo/fryingpan-food-DFZV36VZW4
+restaurant-4.jpg	Krzysztof%20Puszczy%u0144ski	cc0	https://stocksnap.io/photo/cuttingboard-knife-LCJJH18ZNI
+restaurant-5.jpg	Piotr Lohunko	cc0	https://stocksnap.io/photo/dill-herbs-3LQ1ST1N01
+salg-1.jpg	Mike Petrucci	cc0	https://stocksnap.io/photo/shop-store-I93PW8NE0F
+salg-2.jpg	Chuttersnap	cc0	https://stocksnap.io/photo/shop-store-XPBFSRZRLM
+salg-3.jpg	Sergio Rola	cc0	https://stocksnap.io/photo/shop-store-LTUSULGJLM
+salg-4.jpg	Anna Dziubinska	cc0	https://stocksnap.io/photo/london-underground-7E71222234
+salg-5.jpg	Hannah Morgan	cc0	https://stocksnap.io/photo/fashion-clothes-ZN97ZIF3ZU
+frisor-1.jpg	Matt Moloney	cc0	https://stocksnap.io/photo/hairdresser-cut-S7UEWWIRTD
+frisor-2.jpg	Markus Spiske	cc0	https://stocksnap.io/photo/hair-curls-R6CKAMVOMZ
+frisor-3.jpg	Candace McDaniel	cc0	https://stocksnap.io/photo/scissors-comb-A5M4RVGZKE
+frisor-4.jpg	thegetty	cc0	https://www.rawpixel.com/image/14248284/salon-coiffure-hairdressers-shop-eugene-atget
+frisor-5.jpg	None	cc0	https://www.rawpixel.com/image/5923938/photo-image-public-domain-black-person
+
+# Company photos (v11) — one set per company, CC0 / Public Domain, real photos only
+nordlys-elektro-1.jpg | Electrician Electricity | Michal Jarmoluk | CC0 | stocksnap | https://stocksnap.io/photo/electrician-electricity-QJ55PI34SY
+nordlys-elektro-2.jpg | Electrician Electricity | Michal Jarmoluk | CC0 | stocksnap | https://stocksnap.io/photo/electrician-electricity-5OFPE51CY7
+nordlys-elektro-3.jpg | Solar Panels | Matt Bango | CC0 | stocksnap | https://stocksnap.io/photo/solar-panels-EFYB8VJXNT
+nordlys-elektro-4.jpg | Solar Building | Matt Bango | CC0 | stocksnap | https://stocksnap.io/photo/solar-building-EPYDFKPLZJ
+strom-lys-1.jpg | Electric vehicle charging station in Grantham - 3 | Aschroet | CC0 | wikimedia | https://commons.wikimedia.org/w/index.php?curid=71634679
+strom-lys-2.jpg | Electric Car Charging Point, Ditchling Road, Brighton (September 2010) | Hassocks5489 | CC0 | wikimedia | https://commons.wikimedia.org/w/index.php?curid=94962438
+strom-lys-3.jpg | Electrician Electricity | Michal Jarmoluk | CC0 | stocksnap | https://stocksnap.io/photo/electrician-electricity-3A5FXM89OG
+strom-lys-4.jpg | Electricity Switches | Michal Jarmoluk | CC0 | stocksnap | https://stocksnap.io/photo/electricity-switches-81EG7NOR4G
+pixelverket-1.jpg | Network Cable | Lenharth Systems | CC0 | stocksnap | https://stocksnap.io/photo/network-cable-QVKM5X26VN
+pixelverket-2.jpg | Business Working | Startup Stock Photos | CC0 | stocksnap | https://stocksnap.io/photo/business-working-OO7XQL3Q9C
+pixelverket-3.jpg | Wordpress Blogging | Negative Space | CC0 | stocksnap | https://stocksnap.io/photo/wordpress-blogging-3ZHG0XOIT6
+pixelverket-4.jpg | Network Cable | Lenharth Systems | CC0 | stocksnap | https://stocksnap.io/photo/network-cable-KNXOKCUSCK
+fjordbygg-1.jpg | Construction Builder | Michal Jarmoluk | CC0 | stocksnap | https://stocksnap.io/photo/construction-builder-A5Q1BUP3OF
+fjordbygg-2.jpg | Level Construction | Michal Jarmoluk | CC0 | stocksnap | https://stocksnap.io/photo/level-construction-ROG47AU0LS
+fjordbygg-3.jpg | Guy Man | Michal Jarmoluk | CC0 | stocksnap | https://stocksnap.io/photo/guy-man-Q67DPDQSC1
+fjordbygg-4.jpg | Carpenter Working | Burst | CC0 | stocksnap | https://stocksnap.io/photo/carpenter-working-ZMQNOXQMZO
+ski-bygg-1.jpg | Cabin Woods | Spencer Selover | CC0 | stocksnap | https://stocksnap.io/photo/cabin-woods-TTSKFGC6G1
+ski-bygg-2.jpg | Carpenter Workshop | James Frid | CC0 | stocksnap | https://stocksnap.io/photo/carpenter-workshop-YPM6VH3FCW
+ski-bygg-3.jpg | Woodwork Jigsaw | Thijs van der Weide | CC0 | stocksnap | https://stocksnap.io/photo/woodwork-jigsaw-QDKFVAIYGO
+ski-bygg-4.jpg | Woodworking Shavings | fireskystudios.com | CC0 | stocksnap | https://stocksnap.io/photo/woodworking-shavings-1DMG58KRJ8
+aker-mekaniske-1.jpg | Torch Welding | Chetan Menaria | CC0 | stocksnap | https://stocksnap.io/photo/torch-welding-93EDC851A3
+aker-mekaniske-2.jpg | Dark Night | Darius Anton | CC0 | stocksnap | https://stocksnap.io/photo/dark-night-MO2OUO1MD5
+aker-mekaniske-3.jpg | Workbench Machinery | Lisa Fotios | CC0 | stocksnap | https://stocksnap.io/photo/workbench-machinery-RKR8CFTODQ
+aker-mekaniske-4.jpg | Handyman Tools | The World is a Stage | CC0 | stocksnap | https://stocksnap.io/photo/handyman-tools-UUUGZVEU0R
+lindehagen-1.jpg | Caregiver Nurse | Direct Media | CC0 | stocksnap | https://stocksnap.io/photo/caregiver-nurse-PMZZ7WLOAJ
+lindehagen-2.jpg | Caregiver Nurse | Direct Media | CC0 | stocksnap | https://stocksnap.io/photo/caregiver-nurse-TBEMNLXLVQ
+lindehagen-3.jpg | Wheelchair Person | Direct Media | CC0 | stocksnap | https://stocksnap.io/photo/wheelchair-person-OQZYXPNK5H
+lindehagen-4.jpg | Elderly Exercise | Direct Media | CC0 | stocksnap | https://stocksnap.io/photo/elderly-exercise-5QVOCHFUFI
+smak-kjokken-1.jpg | Restaurant Kitchen | Michael Browning | CC0 | stocksnap | https://stocksnap.io/photo/restaurant-kitchen-0HCMIT272C
+smak-kjokken-2.jpg | Fryingpan Food | Patryk Dziejma | CC0 | stocksnap | https://stocksnap.io/photo/fryingpan-food-DFZV36VZW4
+smak-kjokken-3.jpg | Food Cook | Timur Saglambilek | CC0 | stocksnap | https://stocksnap.io/photo/food-cook-1CB40GCIFG
+smak-kjokken-4.jpg | Kitchen Restaurant | Daria Nepriakhina | CC0 | stocksnap | https://stocksnap.io/photo/kitchen-restaurant-JJFJCSLWON
+bolge-digital-1.jpg | Code Coding | Lorenzo Cafaro | CC0 | stocksnap | https://stocksnap.io/photo/code-coding-TIV258VG3N
+bolge-digital-2.jpg | Videographer Cameraman | Leeroy | CC0 | stocksnap | https://stocksnap.io/photo/videographer-cameraman-OQT16Q7SG7
+bolge-digital-3.jpg | Writing Drawing | Green Chameleon | CC0 | stocksnap | https://stocksnap.io/photo/writing-drawing-8Y0EDX4VP9
+bolge-digital-4.jpg | Macbook Laptop | Startup Stock Photos | CC0 | stocksnap | https://stocksnap.io/photo/macbook-laptop-LEJ7HJ5BEA
+frogner-barnehager-1.jpg | Children Playing | Kristin Hardwick | CC0 | stocksnap | https://stocksnap.io/photo/children-playing-G02Q6IVO8J
+frogner-barnehager-2.jpg | Child Boy | Markus Spiske | CC0 | stocksnap | https://stocksnap.io/photo/child-boy-KW4UJ4A79V
+frogner-barnehager-3.jpg | Lego Blocks | Kelly Sikkema | CC0 | stocksnap | https://stocksnap.io/photo/lego-blocks-6T45JNFUXH
+frogner-barnehager-4.jpg | People Kid | Noah Silliman | CC0 | stocksnap | https://stocksnap.io/photo/people-kid-KVJOVBQQOA
+lunde-sport-1.jpg | Crosscountry Skiing | Alec Moore | CC0 | stocksnap | https://stocksnap.io/photo/crosscountry-skiing-KY1D706OSN
+lunde-sport-2.jpg | Bicycle Bike | Wayne Bishop | CC0 | stocksnap | https://stocksnap.io/photo/bicycle-bike-2DBKEPM2OT
+lunde-sport-3.jpg | Skiing Glide | Joshua Reddekopp | CC0 | stocksnap | https://stocksnap.io/photo/skiing-glide-KRXK7LH6XL
+lunde-sport-4.jpg | Ice Skiing | Toa Heftiba | CC0 | stocksnap | https://stocksnap.io/photo/ice-skiing-6HJ5BJNWP2
+salong-saga-1.jpg | Hairdresser Cut | Matt Moloney | CC0 | stocksnap | https://stocksnap.io/photo/hairdresser-cut-S7UEWWIRTD
+salong-saga-2.jpg | Hair Curls | Markus Spiske | CC0 | stocksnap | https://stocksnap.io/photo/hair-curls-R6CKAMVOMZ
+salong-saga-3.jpg | Hair Cut | Candace McDaniel | CC0 | stocksnap | https://stocksnap.io/photo/hair-cut-ASMG0XOU6M
+salong-saga-4.jpg | Scissors Comb | Candace McDaniel | CC0 | stocksnap | https://stocksnap.io/photo/scissors-comb-A5M4RVGZKE
