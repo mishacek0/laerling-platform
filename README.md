@@ -1,5 +1,7 @@
 # Lærling platform — yrko
 
+**Live demo:** https://mishacek0.github.io/laerling-platform/
+
 Clickable HTML prototype of **yrko**, a platform that helps Norwegian vocational students find an apprenticeship (læreplass).
 
 ## Features
